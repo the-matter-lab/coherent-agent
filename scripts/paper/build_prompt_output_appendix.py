@@ -65,9 +65,8 @@ def render():
          "show 50 cached steps; each Qwen output continues to its own end token. "
          "Native references and counted arithmetic trajectories are separate runs. "
          "Whitespace in decoded replies is normalized for display. "
-         "\\texttt{\\textless|im\\_end|\\textgreater} is the literal decoded end-of-sequence (EOS) token. "
-         "A branch labelled `prefix' has not emitted that token within the displayed 50 tokens. "
-         "Both Qwen compiled branches continue to their own end token."),
+         "In the Qwen outputs, \\texttt{\\textless|im\\_end|\\textgreater} is the literal decoded end-of-sequence (EOS) token. "
+         "A branch labelled `prefix' has not emitted an end-of-sequence token within the displayed 50 tokens."),
     ]
     prompts = [branch["prompt"] for branch in shared["iFairy 700M"]["branches"]]
     assert all([branch["prompt"] for branch in model["branches"]] == prompts
@@ -120,7 +119,7 @@ def render():
         lines.append(rf"\paragraph{{{title}.---}}")
         variants = (
             ("Native, cached", [branch["generated_text"] for branch in native["branches"]]),
-            ("Counted operator graph, cached", counted["generated_text"]),
+            ("Counted register program, cached", counted["generated_text"]),
         )
         for label, outputs in variants:
             lines.append(rf"\noindent\emph{{{label}.}}\par")
