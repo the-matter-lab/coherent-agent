@@ -13,6 +13,7 @@ verify:
 verify-paper: verify
 	uv run --locked python -m scripts.paper.build_prompt_output_appendix --check
 	uv run --locked python -m scripts.paper.build_cached_result_table --check
+	uv run --locked pytest -q tests/test_paper_numeric_consistency.py
 
 check: test verify
 
