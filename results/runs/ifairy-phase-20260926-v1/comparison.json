@@ -1,0 +1,27 @@
+{
+  "model": "PKU-DS-LAB/Fairy-plus-minus-i-700M",
+  "tokens_per_branch": 50,
+  "identical_generated_tokens": true,
+  "identical_preserved_histories": true,
+  "phase_projection_calls": 33600,
+  "unchanged_records": 287900,
+  "bitwise_checked_projection_outputs": 234651648,
+  "old_phase_product_bits": 6696927756288,
+  "shared_bank_bits": 9446621184,
+  "old_phase_product_differing_bits": 540754445724,
+  "shared_bank_differing_bits": 959091764,
+  "retained": {
+    "baseline": 13766720838912,
+    "phase_shared": 7079239703808,
+    "reduction_percent": 48.57715365449743
+  },
+  "differing": {
+    "baseline": 2551898157575,
+    "phase_shared": 2012102803615,
+    "reduction_percent": 21.15269970150192
+  },
+  "input_sha256": {
+    "results/runs/cached-scalar-20260925/700m_cached_scalar.json.gz": "431d0efcf5da20fd746ec4ee43eb2510a5b05aec31ef8851e980690b9d7ba7d2",
+    "results/runs/ifairy-phase-20260926-v1/700m_cached_scalar.json.gz": "75b433e690a9b9448bb5f19df54f0e77ab610e0ed43e542fba4a5047a1ea5e37"
+  }
+}

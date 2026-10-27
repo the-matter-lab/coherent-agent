@@ -1,0 +1,1548 @@
+{
+  "format": "OpenQASM 3.0, flat x/cx/ccx only",
+  "config": {
+    "b_w": 4,
+    "b_a": 4,
+    "b_acc": 64,
+    "b_logits": 8,
+    "frac_w": 1,
+    "frac_a": 1,
+    "b_prob": 6,
+    "frac_prob": 3,
+    "frac_lut": 4,
+    "lut_in_bits": 4,
+    "softmax_denom": "divide",
+    "eps": 1e-05,
+    "L": 1,
+    "h": 2,
+    "n_head": 1,
+    "ffn": 4,
+    "vocab": 4,
+    "ctx": 2
+  },
+  "length": 2,
+  "scope": "full inference",
+  "through": "argmax/output",
+  "input_token_bits": 2,
+  "input_qubits": 4,
+  "retained_ancillas": 23451,
+  "scratch_base": 23455,
+  "scratch_peak": 49531,
+  "total_qubits": 72986,
+  "gates": {
+    "x": 210009,
+    "cx": 2638450,
+    "ccx": 888044
+  },
+  "gate_count": 3736503,
+  "nodes": [
+    {
+      "name": "embed/token",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 4,
+      "opcode": "embedding",
+      "gates": 64,
+      "scratch_peak": 5
+    },
+    {
+      "name": "embed/position",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 20,
+      "opcode": "position",
+      "gates": 10,
+      "scratch_peak": 0
+    },
+    {
+      "name": "embed/sum",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 36,
+      "opcode": "add",
+      "gates": 2296,
+      "scratch_peak": 191
+    },
+    {
+      "name": "embed/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 292,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/ln_1/sum",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 308,
+      "opcode": "sum",
+      "gates": 1424,
+      "scratch_peak": 195
+    },
+    {
+      "name": "h0/ln_1/mean/rounded_numerator",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 436,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_1/mean",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 564,
+      "opcode": "divide_constant",
+      "gates": 128,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/ln_1/centered",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 692,
+      "opcode": "subtract",
+      "gates": 5336,
+      "scratch_peak": 380
+    },
+    {
+      "name": "h0/ln_1/squared",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 948,
+      "opcode": "square",
+      "gates": 132932,
+      "scratch_peak": 10726
+    },
+    {
+      "name": "h0/ln_1/sum_squared",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 1204,
+      "opcode": "sum",
+      "gates": 2088,
+      "scratch_peak": 306
+    },
+    {
+      "name": "h0/ln_1/variance/rounded_numerator",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 1332,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_1/variance",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 1460,
+      "opcode": "divide_constant",
+      "gates": 128,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/ln_1/regularized",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 1588,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_1/std",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 1716,
+      "opcode": "isqrt",
+      "gates": 78196,
+      "scratch_peak": 11999
+    },
+    {
+      "name": "h0/ln_1/numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 1844,
+      "opcode": "shift_left",
+      "gates": 252,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/ln_1/normalized/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 2100,
+      "opcode": "round_bias",
+      "gates": 2920,
+      "scratch_peak": 212
+    },
+    {
+      "name": "h0/ln_1/normalized",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 2356,
+      "opcode": "divide",
+      "gates": 644312,
+      "scratch_peak": 49531
+    },
+    {
+      "name": "h0/ln_1/gain_product",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 2612,
+      "opcode": "multiply_parameter",
+      "gates": 2234,
+      "scratch_peak": 309
+    },
+    {
+      "name": "h0/ln_1/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 2868,
+      "opcode": "add_constant",
+      "gates": 1016,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_1/rescaled",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 3124,
+      "opcode": "divide_constant",
+      "gates": 256,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/ln_1/biased",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 3380,
+      "opcode": "add_parameter",
+      "gates": 1016,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_1/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 3636,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/qkv/accumulator",
+      "shape": [
+        2,
+        6
+      ],
+      "bits": 64,
+      "allocated_bits": 768,
+      "kind": "arithmetic",
+      "base": 3652,
+      "opcode": "linear",
+      "gates": 15008,
+      "scratch_peak": 565
+    },
+    {
+      "name": "h0/qkv/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        6
+      ],
+      "bits": 64,
+      "allocated_bits": 768,
+      "kind": "arithmetic",
+      "base": 4420,
+      "opcode": "add_constant",
+      "gates": 5328,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/qkv/rescaled",
+      "shape": [
+        2,
+        6
+      ],
+      "bits": 64,
+      "allocated_bits": 768,
+      "kind": "arithmetic",
+      "base": 5188,
+      "opcode": "divide_constant",
+      "gates": 768,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/qkv/biased",
+      "shape": [
+        2,
+        6
+      ],
+      "bits": 64,
+      "allocated_bits": 768,
+      "kind": "arithmetic",
+      "base": 5956,
+      "opcode": "add_parameter",
+      "gates": 5808,
+      "scratch_peak": 251
+    },
+    {
+      "name": "h0/qkv/output",
+      "shape": [
+        2,
+        6
+      ],
+      "bits": 4,
+      "allocated_bits": 48,
+      "kind": "activation",
+      "base": 6724,
+      "opcode": "saturate",
+      "gates": 10488,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/head0/scores/dot",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 6772,
+      "opcode": "matmul",
+      "gates": 250744,
+      "scratch_peak": 19520
+    },
+    {
+      "name": "h0/head0/scores/scaled",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 7028,
+      "opcode": "multiply_constant",
+      "gates": 256,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/head0/scores/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 7284,
+      "opcode": "add_constant",
+      "gates": 1752,
+      "scratch_peak": 124
+    },
+    {
+      "name": "h0/head0/scores/rescaled",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 7540,
+      "opcode": "divide_constant",
+      "gates": 256,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/head0/scores/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 7796,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/head0/softmax/masked",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "arithmetic",
+      "base": 7812,
+      "opcode": "causal_mask",
+      "gates": 13,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/head0/softmax/maximum",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 7828,
+      "opcode": "maximum",
+      "gates": 970,
+      "scratch_peak": 278
+    },
+    {
+      "name": "h0/head0/softmax/shifted",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 7956,
+      "opcode": "subtract",
+      "gates": 4934,
+      "scratch_peak": 380
+    },
+    {
+      "name": "h0/head0/softmax/exponentials",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 8212,
+      "opcode": "lookup",
+      "gates": 3716,
+      "scratch_peak": 267
+    },
+    {
+      "name": "h0/head0/softmax/causal_exponentials",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 8468,
+      "opcode": "causal_mask",
+      "gates": 15,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/head0/softmax/denominator",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 8724,
+      "opcode": "sum",
+      "gates": 81,
+      "scratch_peak": 22
+    },
+    {
+      "name": "h0/head0/softmax/numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 8852,
+      "opcode": "shift_left",
+      "gates": 15,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/head0/softmax/normalized/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 9108,
+      "opcode": "round_bias",
+      "gates": 141,
+      "scratch_peak": 13
+    },
+    {
+      "name": "h0/head0/softmax/normalized",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 9364,
+      "opcode": "divide",
+      "gates": 439944,
+      "scratch_peak": 34144
+    },
+    {
+      "name": "h0/head0/softmax/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 6,
+      "allocated_bits": 24,
+      "kind": "activation",
+      "base": 9620,
+      "opcode": "saturate",
+      "gates": 3472,
+      "scratch_peak": 247
+    },
+    {
+      "name": "h0/head0/weighted_values/dot",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 9644,
+      "opcode": "matmul",
+      "gates": 250968,
+      "scratch_peak": 19544
+    },
+    {
+      "name": "h0/head0/weighted_values/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 9900,
+      "opcode": "add_constant",
+      "gates": 1728,
+      "scratch_peak": 122
+    },
+    {
+      "name": "h0/head0/weighted_values/rescaled",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 10156,
+      "opcode": "divide_constant",
+      "gates": 256,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/head0/weighted_values/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 10412,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/attn_proj/accumulator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 10428,
+      "opcode": "linear",
+      "gates": 6108,
+      "scratch_peak": 469
+    },
+    {
+      "name": "h0/attn_proj/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 10684,
+      "opcode": "add_constant",
+      "gates": 1776,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/attn_proj/rescaled",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 10940,
+      "opcode": "divide_constant",
+      "gates": 256,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/attn_proj/biased",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 11196,
+      "opcode": "add_parameter",
+      "gates": 1016,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/attn_proj/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 11452,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/residual_1/sum",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 11468,
+      "opcode": "add",
+      "gates": 2848,
+      "scratch_peak": 195
+    },
+    {
+      "name": "h0/residual_1/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 11724,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/ln_2/sum",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 11740,
+      "opcode": "sum",
+      "gates": 1424,
+      "scratch_peak": 195
+    },
+    {
+      "name": "h0/ln_2/mean/rounded_numerator",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 11868,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_2/mean",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 11996,
+      "opcode": "divide_constant",
+      "gates": 128,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/ln_2/centered",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 12124,
+      "opcode": "subtract",
+      "gates": 5336,
+      "scratch_peak": 380
+    },
+    {
+      "name": "h0/ln_2/squared",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 12380,
+      "opcode": "square",
+      "gates": 132932,
+      "scratch_peak": 10726
+    },
+    {
+      "name": "h0/ln_2/sum_squared",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 12636,
+      "opcode": "sum",
+      "gates": 2088,
+      "scratch_peak": 306
+    },
+    {
+      "name": "h0/ln_2/variance/rounded_numerator",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 12764,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_2/variance",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 12892,
+      "opcode": "divide_constant",
+      "gates": 128,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/ln_2/regularized",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 13020,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_2/std",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 13148,
+      "opcode": "isqrt",
+      "gates": 78196,
+      "scratch_peak": 11999
+    },
+    {
+      "name": "h0/ln_2/numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 13276,
+      "opcode": "shift_left",
+      "gates": 252,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/ln_2/normalized/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 13532,
+      "opcode": "round_bias",
+      "gates": 2920,
+      "scratch_peak": 212
+    },
+    {
+      "name": "h0/ln_2/normalized",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 13788,
+      "opcode": "divide",
+      "gates": 644312,
+      "scratch_peak": 49531
+    },
+    {
+      "name": "h0/ln_2/gain_product",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 14044,
+      "opcode": "multiply_parameter",
+      "gates": 2234,
+      "scratch_peak": 309
+    },
+    {
+      "name": "h0/ln_2/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 14300,
+      "opcode": "add_constant",
+      "gates": 1016,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_2/rescaled",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 14556,
+      "opcode": "divide_constant",
+      "gates": 256,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/ln_2/biased",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 14812,
+      "opcode": "add_parameter",
+      "gates": 1016,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/ln_2/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 15068,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/mlp_fc/accumulator",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 64,
+      "allocated_bits": 512,
+      "kind": "arithmetic",
+      "base": 15084,
+      "opcode": "linear",
+      "gates": 10608,
+      "scratch_peak": 600
+    },
+    {
+      "name": "h0/mlp_fc/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 64,
+      "allocated_bits": 512,
+      "kind": "arithmetic",
+      "base": 15596,
+      "opcode": "add_constant",
+      "gates": 3552,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/mlp_fc/rescaled",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 64,
+      "allocated_bits": 512,
+      "kind": "arithmetic",
+      "base": 16108,
+      "opcode": "divide_constant",
+      "gates": 512,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/mlp_fc/biased",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 64,
+      "allocated_bits": 512,
+      "kind": "arithmetic",
+      "base": 16620,
+      "opcode": "add_parameter",
+      "gates": 5792,
+      "scratch_peak": 251
+    },
+    {
+      "name": "h0/mlp_fc/output",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 4,
+      "allocated_bits": 32,
+      "kind": "activation",
+      "base": 17132,
+      "opcode": "saturate",
+      "gates": 6992,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/gelu/output",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 4,
+      "allocated_bits": 32,
+      "kind": "activation",
+      "base": 17164,
+      "opcode": "lookup",
+      "gates": 104,
+      "scratch_peak": 4
+    },
+    {
+      "name": "h0/mlp_proj/accumulator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 17196,
+      "opcode": "linear",
+      "gates": 6488,
+      "scratch_peak": 681
+    },
+    {
+      "name": "h0/mlp_proj/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 17452,
+      "opcode": "add_constant",
+      "gates": 1776,
+      "scratch_peak": 126
+    },
+    {
+      "name": "h0/mlp_proj/rescaled",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 17708,
+      "opcode": "divide_constant",
+      "gates": 256,
+      "scratch_peak": 0
+    },
+    {
+      "name": "h0/mlp_proj/biased",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 17964,
+      "opcode": "add_parameter",
+      "gates": 2016,
+      "scratch_peak": 251
+    },
+    {
+      "name": "h0/mlp_proj/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 18220,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "h0/residual_2/sum",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 18236,
+      "opcode": "add",
+      "gates": 2848,
+      "scratch_peak": 195
+    },
+    {
+      "name": "h0/residual_2/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 18492,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "ln_f/sum",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 18508,
+      "opcode": "sum",
+      "gates": 1424,
+      "scratch_peak": 195
+    },
+    {
+      "name": "ln_f/mean/rounded_numerator",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 18636,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "ln_f/mean",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 18764,
+      "opcode": "divide_constant",
+      "gates": 128,
+      "scratch_peak": 0
+    },
+    {
+      "name": "ln_f/centered",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 18892,
+      "opcode": "subtract",
+      "gates": 5336,
+      "scratch_peak": 380
+    },
+    {
+      "name": "ln_f/squared",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 19148,
+      "opcode": "square",
+      "gates": 132932,
+      "scratch_peak": 10726
+    },
+    {
+      "name": "ln_f/sum_squared",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 19404,
+      "opcode": "sum",
+      "gates": 2088,
+      "scratch_peak": 306
+    },
+    {
+      "name": "ln_f/variance/rounded_numerator",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 19532,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "ln_f/variance",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 19660,
+      "opcode": "divide_constant",
+      "gates": 128,
+      "scratch_peak": 0
+    },
+    {
+      "name": "ln_f/regularized",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 19788,
+      "opcode": "add_constant",
+      "gates": 888,
+      "scratch_peak": 126
+    },
+    {
+      "name": "ln_f/std",
+      "shape": [
+        2,
+        1
+      ],
+      "bits": 64,
+      "allocated_bits": 128,
+      "kind": "arithmetic",
+      "base": 19916,
+      "opcode": "isqrt",
+      "gates": 78196,
+      "scratch_peak": 11999
+    },
+    {
+      "name": "ln_f/numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 20044,
+      "opcode": "shift_left",
+      "gates": 252,
+      "scratch_peak": 0
+    },
+    {
+      "name": "ln_f/normalized/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 20300,
+      "opcode": "round_bias",
+      "gates": 2920,
+      "scratch_peak": 212
+    },
+    {
+      "name": "ln_f/normalized",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 20556,
+      "opcode": "divide",
+      "gates": 644312,
+      "scratch_peak": 49531
+    },
+    {
+      "name": "ln_f/gain_product",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 20812,
+      "opcode": "multiply_parameter",
+      "gates": 2234,
+      "scratch_peak": 309
+    },
+    {
+      "name": "ln_f/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 21068,
+      "opcode": "add_constant",
+      "gates": 1016,
+      "scratch_peak": 126
+    },
+    {
+      "name": "ln_f/rescaled",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 21324,
+      "opcode": "divide_constant",
+      "gates": 256,
+      "scratch_peak": 0
+    },
+    {
+      "name": "ln_f/biased",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 64,
+      "allocated_bits": 256,
+      "kind": "arithmetic",
+      "base": 21580,
+      "opcode": "add_parameter",
+      "gates": 1016,
+      "scratch_peak": 126
+    },
+    {
+      "name": "ln_f/output",
+      "shape": [
+        2,
+        2
+      ],
+      "bits": 4,
+      "allocated_bits": 16,
+      "kind": "activation",
+      "base": 21836,
+      "opcode": "saturate",
+      "gates": 3496,
+      "scratch_peak": 249
+    },
+    {
+      "name": "lm_head/accumulator",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 64,
+      "allocated_bits": 512,
+      "kind": "arithmetic",
+      "base": 21852,
+      "opcode": "linear",
+      "gates": 11156,
+      "scratch_peak": 579
+    },
+    {
+      "name": "lm_head/rescaled/rounded_numerator",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 64,
+      "allocated_bits": 512,
+      "kind": "arithmetic",
+      "base": 22364,
+      "opcode": "add_constant",
+      "gates": 3552,
+      "scratch_peak": 126
+    },
+    {
+      "name": "lm_head/rescaled",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 64,
+      "allocated_bits": 512,
+      "kind": "arithmetic",
+      "base": 22876,
+      "opcode": "divide_constant",
+      "gates": 512,
+      "scratch_peak": 0
+    },
+    {
+      "name": "lm_head/output",
+      "shape": [
+        2,
+        4
+      ],
+      "bits": 8,
+      "allocated_bits": 64,
+      "kind": "activation",
+      "base": 23388,
+      "opcode": "saturate",
+      "gates": 6896,
+      "scratch_peak": 245
+    },
+    {
+      "name": "argmax/output",
+      "shape": [
+        1
+      ],
+      "bits": 3,
+      "allocated_bits": 3,
+      "kind": "activation",
+      "base": 23452,
+      "opcode": "argmax",
+      "gates": 2742,
+      "scratch_peak": 897
+    }
+  ],
+  "invalid_input_extension": "Out-of-vocabulary embedding addresses and division by zero map to zero; sqrt treats its word as unsigned.",
+  "seconds": 3.3036625417880714,
+  "compilation_workers": 1,
+  "qasm_sha256": "1c2f4b0db349ce9f2ea26b05c5c07d5d400ea2cde6ad1c9e1aca7fe636c3ee09",
+  "model_sha256": "408adc28b720f45d4b1ec191cbe3b7b8a1d985394b2e92f4d049abcaeefabbdd",
+  "model_source": "deterministic untrained test fixture",
+  "compiler_sources": {
+    "src/qllm_compiler/quant_forward.py": "0b255d4fdfac93f7d015a963c9bbdd3112f78b4acf3959394cd6686a933df21c",
+    "src/qllm_compiler/compiler/boolean.py": "8b37781bd3d20b44f91b407a43e1685370bb03aeb9597a1fbfda441d27075e6d",
+    "src/qllm_compiler/compiler/qasm.py": "e83a8ba09cfe1992ebbcbf82372db647116d39f333cbd7cd68db5c55e50e3a77"
+  }
+}

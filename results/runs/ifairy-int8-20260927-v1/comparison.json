@@ -1,0 +1,135 @@
+{
+  "model": "PKU-DS-LAB/Fairy-plus-minus-i-700M",
+  "tokens_per_branch": 50,
+  "dense": {
+    "retained_bits": 13766720838912,
+    "differing_bits": 2551898157575,
+    "by_kind": {
+      "scalar_result_macro": {
+        "calls": 285400,
+        "retained_bits": 12661885184,
+        "differing_bits": 2291845002
+      },
+      "scalar_dot": {
+        "calls": 36100,
+        "retained_bits": 13754058953728,
+        "differing_bits": 2549606312573
+      }
+    },
+    "generated_text": [
+      "\nI\u2019m an experimentalist. I read a spin up readout from a measurement. Tell me your thoughts in about 50 words.\nI\u2019m an experimentalist. I read a spin up readout from a measurement. Tell",
+      "\nI\u2019m an experimentalist. I read a spin down readout from a measurement. Tell me your thoughts in about 50 words.\nI\u2019m an experimentalist. I read a spin down readout from a measurement. Tell"
+    ],
+    "max_native_logit_relative_l2": 0.044336531311273575,
+    "native_next_token_matches": 100,
+    "native_next_token_comparisons": 100,
+    "max_precision_error_to_bound": 0.9116072692548537
+  },
+  "phase_shared": {
+    "retained_bits": 7079239703808,
+    "differing_bits": 2012102803615,
+    "by_kind": {
+      "scalar_result_macro": {
+        "calls": 285400,
+        "retained_bits": 12661885184,
+        "differing_bits": 2291845002
+      },
+      "scalar_dot": {
+        "calls": 2500,
+        "retained_bits": 358931780608,
+        "differing_bits": 98608094181
+      },
+      "phase_shared_dot": {
+        "calls": 33600,
+        "retained_bits": 6707646038016,
+        "differing_bits": 1911202864432
+      }
+    },
+    "generated_text": [
+      "\nI\u2019m an experimentalist. I read a spin up readout from a measurement. Tell me your thoughts in about 50 words.\nI\u2019m an experimentalist. I read a spin up readout from a measurement. Tell",
+      "\nI\u2019m an experimentalist. I read a spin down readout from a measurement. Tell me your thoughts in about 50 words.\nI\u2019m an experimentalist. I read a spin down readout from a measurement. Tell"
+    ],
+    "max_native_logit_relative_l2": 0.044336531311273575,
+    "native_next_token_matches": 100,
+    "native_next_token_comparisons": 100,
+    "max_precision_error_to_bound": 0.9116072692548537
+  },
+  "int8_inplace": {
+    "retained_bits": 384345516288,
+    "differing_bits": 103020782077,
+    "by_kind": {
+      "scalar_result_macro": {
+        "calls": 470200,
+        "retained_bits": 21265700096,
+        "differing_bits": 4158949132
+      },
+      "scalar_dot": {
+        "calls": 2500,
+        "retained_bits": 358931780608,
+        "differing_bits": 98268992565
+      },
+      "integer_result_macro": {
+        "calls": 16800,
+        "retained_bits": 393609216,
+        "differing_bits": 61704742
+      },
+      "int8_inplace_dot": {
+        "calls": 33600,
+        "retained_bits": 3754426368,
+        "differing_bits": 531135638
+      }
+    },
+    "generated_text": [
+      "\nI\u2019m an experimentalist. I read a spin up readout from a measurement. Tell me your thoughts in about 50 words.\nI\u2019m an experimentalist. I read a spin up readout from a measurement. Tell",
+      "\nI\u2019m an experimentalist. I read a spin down readout from a measurement. Tell me your thoughts in about 50 words.\nI\u2019m an experimentalist. I read a spin down readout from a measurement. Tell"
+    ],
+    "max_native_logit_relative_l2": 0.04323706030845642,
+    "native_next_token_matches": 100,
+    "native_next_token_comparisons": 100,
+    "max_precision_error_to_bound": 0.9960482737305134
+  },
+  "aligned_projection_calls": 33600,
+  "exact_integer_outputs_checked": 234651648,
+  "integer_clean_scratch_peak_bits": 196,
+  "max_legacy_projection_relative_l2": 0.004755451809614897,
+  "legacy_projection_differing_bits": 196399096,
+  "token_comparison_to_phase_shared": [
+    {
+      "matching_positions": 50,
+      "total_positions": 50,
+      "first_different_position": null
+    },
+    {
+      "matching_positions": 50,
+      "total_positions": 50,
+      "first_different_position": null
+    }
+  ],
+  "reductions": {
+    "dense": {
+      "retained_bits": {
+        "factor": 35.81860658053375,
+        "percent": 97.20815493547572
+      },
+      "differing_bits": {
+        "factor": 24.770712337124902,
+        "percent": 95.96297439334734
+      }
+    },
+    "phase_shared": {
+      "retained_bits": {
+        "factor": 18.418947025007945,
+        "percent": 94.57080799112853
+      },
+      "differing_bits": {
+        "factor": 19.531037942529984,
+        "percent": 94.87994440980302
+      }
+    }
+  },
+  "input_sha256": {
+    "results/runs/cached-scalar-20260925/700m_cached_scalar.json.gz": "431d0efcf5da20fd746ec4ee43eb2510a5b05aec31ef8851e980690b9d7ba7d2",
+    "results/runs/ifairy-phase-20260926-v1/700m_cached_scalar.json.gz": "75b433e690a9b9448bb5f19df54f0e77ab610e0ed43e542fba4a5047a1ea5e37",
+    "results/runs/ifairy-int8-20260927-v1/700m_cached_scalar.json.gz": "cffbd4dd873104f52eec2016ed0c45460c4d81ae5226c8faded15286b50a0cfd"
+  }
+}

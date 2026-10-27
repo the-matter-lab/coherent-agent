@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.venv/
+tmp/
+*.log
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*Notes.bib
+/*.pdf
+data/
+output/qasm/*
+!output/qasm/*.json
+output/logs/
+# Full scalar traces are committed losslessly compressed; raw local copies stay.
+results/runs/**/*_cached_scalar.json
+
+# Optional independent manuscript checkout.
+/paper/

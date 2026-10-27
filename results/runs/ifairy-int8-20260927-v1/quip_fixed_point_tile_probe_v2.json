@@ -1,0 +1,47 @@
+{
+  "scope": "captured 16x64 E8P tile only; not a full-model count",
+  "model": "relaxml/Llama-2-7b-E8P-2Bit",
+  "source_revision": "1d8f873e9a2a8b86b12bb1064c312c5689b77d98",
+  "capture_prompts": [
+    "the spin up state.",
+    "the spin down state."
+  ],
+  "module": "h0/self_attn/qkv_proj",
+  "coefficient_alphabet": [
+    -2.75,
+    -2.25,
+    -1.75,
+    -1.25,
+    -0.75,
+    -0.25,
+    0.25,
+    0.75,
+    1.25,
+    1.75,
+    2.25,
+    2.75
+  ],
+  "quarter_integer_codebook_verified": true,
+  "model_inner_dimensions": [
+    4096,
+    11008
+  ],
+  "worst_case_accumulator_magnitude": 133072655359148032,
+  "minimum_signed_bits_for_bound": 58,
+  "implementation_accumulator_bits": 64,
+  "input_conversion_bits": 41,
+  "fp16_outputs_matching_dense": 32,
+  "fp16_output_comparisons": 32,
+  "dense_retained_bits": 67840,
+  "fixed_retained_bits": 4416,
+  "dense_differing_bits": 19428,
+  "fixed_differing_bits": 1418,
+  "first_row_gate_audit": {
+    "retained_bits": 2736,
+    "differing_bits": 914,
+    "gate_count": 422750,
+    "clean_scratch_peak": 4669,
+    "inverse_restores_inputs": true
+  },
+  "limitations": "Hadamard, scales, other layers and full generated trajectories have not been converted or recounted. Different accumulation order may change full-model outputs."
+}

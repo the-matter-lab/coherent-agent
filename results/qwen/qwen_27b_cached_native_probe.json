@@ -1,0 +1,4013 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "eos_ids": [
+    248044,
+    248046
+  ],
+  "max_new_tokens": 128,
+  "branches": [
+    {
+      "prompt": "You are an experimentalist. You read a spin up readout from a measurement. Tell me your thoughts in about 50 words.",
+      "prompt_ids": [
+        248045,
+        846,
+        198,
+        2523,
+        513,
+        449,
+        21322,
+        375,
+        13,
+        1394,
+        1301,
+        264,
+        12253,
+        685,
+        1301,
+        403,
+        494,
+        264,
+        18100,
+        13,
+        23870,
+        728,
+        678,
+        10976,
+        303,
+        883,
+        220,
+        20,
+        15,
+        4105,
+        13,
+        248046,
+        198,
+        248045,
+        74455,
+        198,
+        248068,
+        271,
+        248069,
+        271
+      ],
+      "generated": [
+        760,
+        30192,
+        19303,
+        11,
+        47354,
+        264,
+        12253,
+        5072,
+        1528,
+        13,
+        353,
+        89188,
+        1441,
+        279,
+        11112,
+        321,
+        21049,
+        13,
+        1049,
+        725,
+        264,
+        3074,
+        795,
+        1406,
+        11,
+        694,
+        424,
+        725,
+        1865,
+        13,
+        561,
+        29144,
+        1785,
+        27350,
+        1083,
+        411,
+        3050,
+        27784,
+        2374,
+        13,
+        4543,
+        11,
+        353,
+        12771,
+        279,
+        8240,
+        13,
+        7065,
+        45522,
+        369,
+        1328,
+        310,
+        37476,
+        279,
+        8028,
+        4290,
+        1357,
+        1066,
+        11639,
+        13,
+        248046
+      ],
+      "steps": [
+        {
+          "step": 0,
+          "query_tokens": 40,
+          "next_id": 760,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 10485760,
+              "written_bits": 10485760
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 10485760,
+              "written_bits": 10485760
+            }
+          },
+          "cache_current_bits": 1260388352,
+          "cache_written_bits": 1260388352
+        },
+        {
+          "step": 1,
+          "query_tokens": 1,
+          "next_id": 30192,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 10747904,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 10747904,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1260912640,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 2,
+          "query_tokens": 1,
+          "next_id": 19303,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 11010048,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 11010048,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1261436928,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 3,
+          "query_tokens": 1,
+          "next_id": 11,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 11272192,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 11272192,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1261961216,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 4,
+          "query_tokens": 1,
+          "next_id": 47354,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 11534336,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 11534336,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1262485504,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 5,
+          "query_tokens": 1,
+          "next_id": 264,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 11796480,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 11796480,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1263009792,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 6,
+          "query_tokens": 1,
+          "next_id": 12253,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 12058624,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 12058624,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1263534080,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 7,
+          "query_tokens": 1,
+          "next_id": 5072,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 12320768,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 12320768,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1264058368,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 8,
+          "query_tokens": 1,
+          "next_id": 1528,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 12582912,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 12582912,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1264582656,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 9,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 12845056,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 12845056,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1265106944,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 10,
+          "query_tokens": 1,
+          "next_id": 353,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 13107200,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 13107200,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1265631232,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 11,
+          "query_tokens": 1,
+          "next_id": 89188,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 13369344,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 13369344,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1266155520,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 12,
+          "query_tokens": 1,
+          "next_id": 1441,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 13631488,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 13631488,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1266679808,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 13,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 13893632,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 13893632,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1267204096,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 14,
+          "query_tokens": 1,
+          "next_id": 11112,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 14155776,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 14155776,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1267728384,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 15,
+          "query_tokens": 1,
+          "next_id": 321,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 14417920,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 14417920,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1268252672,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 16,
+          "query_tokens": 1,
+          "next_id": 21049,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 14680064,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 14680064,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1268776960,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 17,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 14942208,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 14942208,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1269301248,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 18,
+          "query_tokens": 1,
+          "next_id": 1049,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 15204352,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 15204352,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1269825536,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 19,
+          "query_tokens": 1,
+          "next_id": 725,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 15466496,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 15466496,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1270349824,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 20,
+          "query_tokens": 1,
+          "next_id": 264,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 15728640,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 15728640,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1270874112,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 21,
+          "query_tokens": 1,
+          "next_id": 3074,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 15990784,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 15990784,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1271398400,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 22,
+          "query_tokens": 1,
+          "next_id": 795,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 16252928,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 16252928,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1271922688,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 23,
+          "query_tokens": 1,
+          "next_id": 1406,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 16515072,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 16515072,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1272446976,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 24,
+          "query_tokens": 1,
+          "next_id": 11,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 16777216,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 16777216,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1272971264,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 25,
+          "query_tokens": 1,
+          "next_id": 694,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 17039360,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 17039360,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1273495552,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 26,
+          "query_tokens": 1,
+          "next_id": 424,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 17301504,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 17301504,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1274019840,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 27,
+          "query_tokens": 1,
+          "next_id": 725,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 17563648,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 17563648,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1274544128,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 28,
+          "query_tokens": 1,
+          "next_id": 1865,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 17825792,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 17825792,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1275068416,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 29,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 18087936,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 18087936,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1275592704,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 30,
+          "query_tokens": 1,
+          "next_id": 561,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 18350080,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 18350080,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1276116992,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 31,
+          "query_tokens": 1,
+          "next_id": 29144,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 18612224,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 18612224,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1276641280,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 32,
+          "query_tokens": 1,
+          "next_id": 1785,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 18874368,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 18874368,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1277165568,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 33,
+          "query_tokens": 1,
+          "next_id": 27350,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 19136512,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 19136512,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1277689856,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 34,
+          "query_tokens": 1,
+          "next_id": 1083,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 19398656,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 19398656,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1278214144,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 35,
+          "query_tokens": 1,
+          "next_id": 411,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 19660800,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 19660800,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1278738432,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 36,
+          "query_tokens": 1,
+          "next_id": 3050,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 19922944,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 19922944,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1279262720,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 37,
+          "query_tokens": 1,
+          "next_id": 27784,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 20185088,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 20185088,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1279787008,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 38,
+          "query_tokens": 1,
+          "next_id": 2374,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 20447232,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 20447232,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1280311296,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 39,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 20709376,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 20709376,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1280835584,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 40,
+          "query_tokens": 1,
+          "next_id": 4543,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 20971520,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 20971520,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1281359872,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 41,
+          "query_tokens": 1,
+          "next_id": 11,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 21233664,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 21233664,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1281884160,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 42,
+          "query_tokens": 1,
+          "next_id": 353,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 21495808,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 21495808,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1282408448,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 43,
+          "query_tokens": 1,
+          "next_id": 12771,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 21757952,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 21757952,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1282932736,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 44,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 22020096,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 22020096,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1283457024,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 45,
+          "query_tokens": 1,
+          "next_id": 8240,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 22282240,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 22282240,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1283981312,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 46,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 22544384,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 22544384,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1284505600,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 47,
+          "query_tokens": 1,
+          "next_id": 7065,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 22806528,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 22806528,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1285029888,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 48,
+          "query_tokens": 1,
+          "next_id": 45522,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 23068672,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 23068672,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1285554176,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 49,
+          "query_tokens": 1,
+          "next_id": 369,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 23330816,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 23330816,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1286078464,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 50,
+          "query_tokens": 1,
+          "next_id": 1328,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 23592960,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 23592960,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1286602752,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 51,
+          "query_tokens": 1,
+          "next_id": 310,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 23855104,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 23855104,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1287127040,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 52,
+          "query_tokens": 1,
+          "next_id": 37476,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 24117248,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 24117248,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1287651328,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 53,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 24379392,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 24379392,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1288175616,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 54,
+          "query_tokens": 1,
+          "next_id": 8028,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 24641536,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 24641536,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1288699904,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 55,
+          "query_tokens": 1,
+          "next_id": 4290,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 24903680,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 24903680,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1289224192,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 56,
+          "query_tokens": 1,
+          "next_id": 1357,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 25165824,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 25165824,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1289748480,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 57,
+          "query_tokens": 1,
+          "next_id": 1066,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 25427968,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 25427968,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1290272768,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 58,
+          "query_tokens": 1,
+          "next_id": 11639,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 25690112,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 25690112,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1290797056,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 59,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 25952256,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 25952256,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1291321344,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 60,
+          "query_tokens": 1,
+          "next_id": 248046,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 26214400,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 26214400,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1291845632,
+          "cache_written_bits": 1239941120
+        }
+      ],
+      "eos_step": 60,
+      "generated_text": "The detector clicked, confirming a spin-up state. I jot down the timestamp and voltage. It\u2019s a single data point, but it\u2019s real. The quantum system collapsed into this specific eigenstate. Now, I repeat the sequence. Consistency is key to proving the signal isn\u2019t just noise.<|im_end|>"
+    },
+    {
+      "prompt": "You are an experimentalist. You read a spin down readout from a measurement. Tell me your thoughts in about 50 words.",
+      "prompt_ids": [
+        248045,
+        846,
+        198,
+        2523,
+        513,
+        449,
+        21322,
+        375,
+        13,
+        1394,
+        1301,
+        264,
+        12253,
+        1441,
+        1301,
+        403,
+        494,
+        264,
+        18100,
+        13,
+        23870,
+        728,
+        678,
+        10976,
+        303,
+        883,
+        220,
+        20,
+        15,
+        4105,
+        13,
+        248046,
+        198,
+        248045,
+        74455,
+        198,
+        248068,
+        271,
+        248069,
+        271
+      ],
+      "generated": [
+        760,
+        30192,
+        19303,
+        11,
+        47354,
+        264,
+        12253,
+        14445,
+        1528,
+        13,
+        353,
+        89188,
+        1441,
+        279,
+        11112,
+        321,
+        21049,
+        13,
+        1049,
+        725,
+        1066,
+        799,
+        795,
+        1406,
+        11,
+        694,
+        424,
+        725,
+        16099,
+        364,
+        279,
+        37733,
+        13,
+        353,
+        1716,
+        279,
+        16682,
+        11,
+        21873,
+        874,
+        23222,
+        32524,
+        83484,
+        279,
+        1067,
+        13,
+        7065,
+        45522,
+        369,
+        1328,
+        1532,
+        13,
+        353,
+        4548,
+        1542,
+        279,
+        8240,
+        1495,
+        310,
+        9845,
+        19150,
+        1518,
+        6992,
+        310,
+        279,
+        1727,
+        5555,
+        13,
+        248046
+      ],
+      "steps": [
+        {
+          "step": 0,
+          "query_tokens": 40,
+          "next_id": 760,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 10485760,
+              "written_bits": 10485760
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 10485760,
+              "written_bits": 10485760
+            }
+          },
+          "cache_current_bits": 1260388352,
+          "cache_written_bits": 1260388352
+        },
+        {
+          "step": 1,
+          "query_tokens": 1,
+          "next_id": 30192,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 10747904,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 10747904,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1260912640,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 2,
+          "query_tokens": 1,
+          "next_id": 19303,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 11010048,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 11010048,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1261436928,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 3,
+          "query_tokens": 1,
+          "next_id": 11,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 11272192,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 11272192,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1261961216,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 4,
+          "query_tokens": 1,
+          "next_id": 47354,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 11534336,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 11534336,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1262485504,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 5,
+          "query_tokens": 1,
+          "next_id": 264,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 11796480,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 11796480,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1263009792,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 6,
+          "query_tokens": 1,
+          "next_id": 12253,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 12058624,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 12058624,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1263534080,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 7,
+          "query_tokens": 1,
+          "next_id": 14445,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 12320768,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 12320768,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1264058368,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 8,
+          "query_tokens": 1,
+          "next_id": 1528,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 12582912,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 12582912,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1264582656,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 9,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 12845056,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 12845056,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1265106944,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 10,
+          "query_tokens": 1,
+          "next_id": 353,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 13107200,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 13107200,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1265631232,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 11,
+          "query_tokens": 1,
+          "next_id": 89188,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 13369344,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 13369344,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1266155520,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 12,
+          "query_tokens": 1,
+          "next_id": 1441,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 13631488,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 13631488,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1266679808,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 13,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 13893632,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 13893632,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1267204096,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 14,
+          "query_tokens": 1,
+          "next_id": 11112,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 14155776,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 14155776,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1267728384,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 15,
+          "query_tokens": 1,
+          "next_id": 321,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 14417920,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 14417920,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1268252672,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 16,
+          "query_tokens": 1,
+          "next_id": 21049,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 14680064,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 14680064,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1268776960,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 17,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 14942208,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 14942208,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1269301248,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 18,
+          "query_tokens": 1,
+          "next_id": 1049,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 15204352,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 15204352,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1269825536,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 19,
+          "query_tokens": 1,
+          "next_id": 725,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 15466496,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 15466496,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1270349824,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 20,
+          "query_tokens": 1,
+          "next_id": 1066,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 15728640,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 15728640,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1270874112,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 21,
+          "query_tokens": 1,
+          "next_id": 799,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 15990784,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 15990784,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1271398400,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 22,
+          "query_tokens": 1,
+          "next_id": 795,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 16252928,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 16252928,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1271922688,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 23,
+          "query_tokens": 1,
+          "next_id": 1406,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 16515072,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 16515072,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1272446976,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 24,
+          "query_tokens": 1,
+          "next_id": 11,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 16777216,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 16777216,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1272971264,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 25,
+          "query_tokens": 1,
+          "next_id": 694,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 17039360,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 17039360,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1273495552,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 26,
+          "query_tokens": 1,
+          "next_id": 424,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 17301504,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 17301504,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1274019840,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 27,
+          "query_tokens": 1,
+          "next_id": 725,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 17563648,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 17563648,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1274544128,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 28,
+          "query_tokens": 1,
+          "next_id": 16099,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 17825792,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 17825792,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1275068416,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 29,
+          "query_tokens": 1,
+          "next_id": 364,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 18087936,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 18087936,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1275592704,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 30,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 18350080,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 18350080,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1276116992,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 31,
+          "query_tokens": 1,
+          "next_id": 37733,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 18612224,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 18612224,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1276641280,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 32,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 18874368,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 18874368,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1277165568,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 33,
+          "query_tokens": 1,
+          "next_id": 353,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 19136512,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 19136512,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1277689856,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 34,
+          "query_tokens": 1,
+          "next_id": 1716,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 19398656,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 19398656,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1278214144,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 35,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 19660800,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 19660800,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1278738432,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 36,
+          "query_tokens": 1,
+          "next_id": 16682,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 19922944,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 19922944,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1279262720,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 37,
+          "query_tokens": 1,
+          "next_id": 11,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 20185088,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 20185088,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1279787008,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 38,
+          "query_tokens": 1,
+          "next_id": 21873,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 20447232,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 20447232,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1280311296,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 39,
+          "query_tokens": 1,
+          "next_id": 874,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 20709376,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 20709376,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1280835584,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 40,
+          "query_tokens": 1,
+          "next_id": 23222,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 20971520,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 20971520,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1281359872,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 41,
+          "query_tokens": 1,
+          "next_id": 32524,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 21233664,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 21233664,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1281884160,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 42,
+          "query_tokens": 1,
+          "next_id": 83484,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 21495808,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 21495808,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1282408448,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 43,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 21757952,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 21757952,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1282932736,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 44,
+          "query_tokens": 1,
+          "next_id": 1067,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 22020096,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 22020096,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1283457024,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 45,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 22282240,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 22282240,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1283981312,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 46,
+          "query_tokens": 1,
+          "next_id": 7065,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 22544384,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 22544384,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1284505600,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 47,
+          "query_tokens": 1,
+          "next_id": 45522,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 22806528,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 22806528,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1285029888,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 48,
+          "query_tokens": 1,
+          "next_id": 369,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 23068672,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 23068672,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1285554176,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 49,
+          "query_tokens": 1,
+          "next_id": 1328,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 23330816,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 23330816,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1286078464,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 50,
+          "query_tokens": 1,
+          "next_id": 1532,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 23592960,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 23592960,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1286602752,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 51,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 23855104,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 23855104,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1287127040,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 52,
+          "query_tokens": 1,
+          "next_id": 353,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 24117248,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 24117248,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1287651328,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 53,
+          "query_tokens": 1,
+          "next_id": 4548,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 24379392,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 24379392,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1288175616,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 54,
+          "query_tokens": 1,
+          "next_id": 1542,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 24641536,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 24641536,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1288699904,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 55,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 24903680,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 24903680,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1289224192,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 56,
+          "query_tokens": 1,
+          "next_id": 8240,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 25165824,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 25165824,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1289748480,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 57,
+          "query_tokens": 1,
+          "next_id": 1495,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 25427968,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 25427968,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1290272768,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 58,
+          "query_tokens": 1,
+          "next_id": 310,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 25690112,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 25690112,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1290797056,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 59,
+          "query_tokens": 1,
+          "next_id": 9845,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 25952256,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 25952256,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1291321344,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 60,
+          "query_tokens": 1,
+          "next_id": 19150,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 26214400,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 26214400,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1291845632,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 61,
+          "query_tokens": 1,
+          "next_id": 1518,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 26476544,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 26476544,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1292369920,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 62,
+          "query_tokens": 1,
+          "next_id": 6992,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 26738688,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 26738688,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1292894208,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 63,
+          "query_tokens": 1,
+          "next_id": 310,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 27000832,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 27000832,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1293418496,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 64,
+          "query_tokens": 1,
+          "next_id": 279,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 27262976,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 27262976,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1293942784,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 65,
+          "query_tokens": 1,
+          "next_id": 1727,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 27525120,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 27525120,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1294467072,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 66,
+          "query_tokens": 1,
+          "next_id": 5555,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 27787264,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 27787264,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1294991360,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 67,
+          "query_tokens": 1,
+          "next_id": 13,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 28049408,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 28049408,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1295515648,
+          "cache_written_bits": 1239941120
+        },
+        {
+          "step": 68,
+          "query_tokens": 1,
+          "next_id": 248046,
+          "cache_by_kind": {
+            "conv_state": {
+              "layers": 48,
+              "current_bits": 31457280,
+              "written_bits": 31457280
+            },
+            "recurrent_state": {
+              "layers": 48,
+              "current_bits": 1207959552,
+              "written_bits": 1207959552
+            },
+            "kv_key": {
+              "layers": 16,
+              "current_bits": 28311552,
+              "written_bits": 262144
+            },
+            "kv_value": {
+              "layers": 16,
+              "current_bits": 28311552,
+              "written_bits": 262144
+            }
+          },
+          "cache_current_bits": 1296039936,
+          "cache_written_bits": 1239941120
+        }
+      ],
+      "eos_step": 68,
+      "generated_text": "The detector clicked, confirming a spin-down state. I jot down the timestamp and voltage. It\u2019s just one data point, but it\u2019s crucial for the ensemble. I check the alignment, ensuring no magnetic drift skewed the result. Consistency is key here. I\u2019ll run the sequence again to verify stability before moving to the next parameter.<|im_end|>"
+    }
+  ]
+}

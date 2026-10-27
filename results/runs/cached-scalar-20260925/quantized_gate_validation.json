@@ -1,0 +1,16 @@
+[
+  {
+    "passed": true,
+    "dtype": "torch.bfloat16",
+    "retained_bits": 352,
+    "differing_bits": 57,
+    "gate_count": 412480
+  },
+  {
+    "passed": true,
+    "dtype": "torch.float16",
+    "retained_bits": 352,
+    "differing_bits": 54,
+    "gate_count": 413612
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "input_qubits": 32,
+  "retained_ancilla_qubits": 128,
+  "scratch_peak": 196,
+  "gate_count": 9504,
+  "qasm_parsed": true,
+  "basis_audit": {
+    "input_qubits": 32,
+    "retained_ancilla_qubits": 128,
+    "differing_ancilla_bits": 87,
+    "scratch_peak": 196,
+    "gate_count": 9504,
+    "integer_updates": 8,
+    "outputs": [
+      [
+        -383,
+        256,
+        127,
+        0
+      ],
+      [
+        382,
+        -255,
+        -127,
+        0
+      ]
+    ],
+    "clean_scratch": true,
+    "inverse_restores_inputs": true
+  }
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "coherent-agent"
+version = "0.1.0"
+description = "Reversible language-model inference and ancilla accounting"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=1.26,<3",
+    "torch>=2.5,<3",
+    "modal>=1,<2",
+    "matplotlib>=3.9,<4",
+    "openqasm3[parser]>=1,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qllm_compiler", "scripts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

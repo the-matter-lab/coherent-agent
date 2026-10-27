@@ -1,0 +1,22 @@
+{
+  "quantized": {
+    "iFairy 700M": "results/runs/ifairy-int8-20260927-v1/700m_cached_scalar.json.gz",
+    "iFairy 1.3B": "results/runs/ifairy-int8-1p3b-20260927-v1/1p3b_cached_scalar.json.gz",
+    "QuIP# 7B": "results/runs/quip-fixed-20260927-v1/quip_cached_scalar.json.gz"
+  },
+  "comparisons": {
+    "iFairy 700M": "results/runs/ifairy-int8-20260927-v1/comparison.json",
+    "QuIP# 7B": "results/runs/quip-fixed-20260927-v1/comparison.json",
+    "iFairy 1.3B": "results/runs/ifairy-int8-1p3b-20260927-v1/comparison.json"
+  },
+  "storage_scenario": {
+    "seconds": 3600,
+    "relative_visibility": 0.9,
+    "universe_age_years": 13800000000,
+    "seconds_per_year": 31557600
+  },
+  "qwen": {
+    "7b": "results/runs/cached-scalar-20260925/qwen_7b_experimentalist_cached_multistep.json",
+    "27b": "results/runs/cached-scalar-20260925/qwen_27b_experimentalist_cached_multistep.json"
+  }
+}

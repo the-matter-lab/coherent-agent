@@ -1,0 +1,95 @@
+{
+  "model": "PKU-DS-LAB/Fairy-plus-minus-i-1.3B",
+  "tokens_per_branch": 50,
+  "dense": {
+    "retained_bits": 24304758446336,
+    "differing_bits": 5119271519716,
+    "by_kind": {
+      "scalar_result_macro": {
+        "calls": 285400,
+        "retained_bits": 17033281792,
+        "differing_bits": 3983541063
+      },
+      "scalar_dot": {
+        "calls": 36100,
+        "retained_bits": 24287725164544,
+        "differing_bits": 5115287978653
+      }
+    },
+    "generated_text": [
+      "\nI'm not sure what you mean by \"experimentalist.\"\nI'm not sure what you mean by \"readout.\"\nI'm not sure what you mean by \"mechanical.\"\nI'm not sure",
+      "\nI'm not sure what you mean by \"experimentalist\". I'm an experimentalist, but I'm not an experimentalist. I'm a physicist, but I'm not an experimentalist. I'"
+    ],
+    "max_native_logit_relative_l2": 0.07961571961641312,
+    "native_next_token_matches": 96,
+    "native_next_token_comparisons": 100,
+    "max_precision_error_to_bound": 0.8267512670943972
+  },
+  "int8_inplace": {
+    "retained_bits": 512638390016,
+    "differing_bits": 171818501960,
+    "by_kind": {
+      "scalar_result_macro": {
+        "calls": 470200,
+        "retained_bits": 28501881088,
+        "differing_bits": 7339492830
+      },
+      "scalar_dot": {
+        "calls": 2500,
+        "retained_bits": 478606465024,
+        "differing_bits": 162652270150
+      },
+      "integer_result_macro": {
+        "calls": 16800,
+        "retained_bits": 524772864,
+        "differing_bits": 167460915
+      },
+      "int8_inplace_dot": {
+        "calls": 33600,
+        "retained_bits": 5005271040,
+        "differing_bits": 1659278065
+      }
+    },
+    "generated_text": [
+      "\nI think the most important thing is to understand the experimental design. I think the most important thing is to understand the experimental design. I think the most important thing is to understand the experimental design. I think the most important thing is to understand the",
+      "\n\nA: The word \"experimental\" is used to describe a measurement that is not intended to be repeated. \n\nA: The word \"experiment\" is used to describe a measurement that is repeated.\n\nA: The"
+    ],
+    "max_native_logit_relative_l2": 0.039791420102119446,
+    "native_next_token_matches": 96,
+    "native_next_token_comparisons": 100,
+    "max_precision_error_to_bound": 0.9960482737305134
+  },
+  "aligned_projection_calls": 33600,
+  "exact_integer_outputs_checked": 312829440,
+  "integer_clean_scratch_peak_bits": 196,
+  "max_legacy_projection_relative_l2": 0.003978942520916462,
+  "legacy_projection_differing_bits": 260625653,
+  "token_comparison_to_dense": [
+    {
+      "matching_positions": 2,
+      "total_positions": 50,
+      "first_different_position": 3
+    },
+    {
+      "matching_positions": 1,
+      "total_positions": 50,
+      "first_different_position": 2
+    }
+  ],
+  "reductions": {
+    "dense": {
+      "retained_bits": {
+        "factor": 47.411116529094556,
+        "percent": 97.89079002308175
+      },
+      "differing_bits": {
+        "factor": 29.79464645145018,
+        "percent": 96.64369234375887
+      }
+    }
+  },
+  "input_sha256": {
+    "results/runs/cached-scalar-20260925/1p3b_cached_scalar.json.gz": "c335ed8f62801bccc748e4596f10e6313c56a1c423f3b35343bb7b33c7d880bf",
+    "results/runs/ifairy-int8-1p3b-20260927-v1/1p3b_cached_scalar.json.gz": "e37c94df7a233170793f2615779b4378c2072b8e527544035482cd5469843c54"
+  }
+}

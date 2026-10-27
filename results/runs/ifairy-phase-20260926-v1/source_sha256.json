@@ -1,0 +1,8 @@
+{
+  "scripts/experiments/count_quantized_cached_modal.py": "44d7bbefd30295edaf07c905f1a81993c6a7ee398df907f09065032fc6c7e155",
+  "scripts/experiments/quantized_scalar_runtime.py": "1959c1856888addae99c40d5e78e03fdea45c0f34ded0d17ca254bf0afe92c39",
+  "scripts/experiments/ifairy_phase_runtime.py": "c742c716ffe40d92fb1677ad2e46aa5e9112ce6b73d4616a0b6d75c33dd97a13",
+  "src/qllm_compiler/compiler/phase_linear.py": "1cdf24d2d4cf7f490d0ba876b4f3e1ff2ea5435c4afeaedc35ad24663e3c507f",
+  "tests/test_phase_linear.py": "c68b3f2c031799a1b142c026c6adbcc6494140828dc471b79533b844c2340ba5",
+  "scripts/validation/verify_cached_scalar_run.py": "e88f5eb97f1cfc6f41beca738ddb4e6a7fb90e5637f4144209a33bce51c559b8"
+}

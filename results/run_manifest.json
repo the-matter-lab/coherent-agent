@@ -1,0 +1,190 @@
+{
+  "description": "Retained scalar experiments, floating references, native outputs, and gate audits. Hashes certify artifact preservation, not scientific validity. Embedded source hashes remain unchanged.",
+  "reports": [
+    {
+      "path": "output/qasm/tiny_T2.manifest.json",
+      "bytes": 30412,
+      "sha256": "58b6b7e2294a7b126b54e8b8c481217af0ce7e1ede70aa44bdc4e84ca7187ce0"
+    },
+    {
+      "path": "output/qasm/tiny_T2.verification.json",
+      "bytes": 1551,
+      "sha256": "041225a3f778da87640d426dfd2b313d5858be3a95e3bf0e8648ab59cb895de0"
+    },
+    {
+      "path": "results/generation/shared_experimentalist_cached_native.json",
+      "bytes": 243043,
+      "sha256": "57e9c2bd9e2a32891f971b65eebd674e36306e76ac00a68403ef8e26346cc181"
+    },
+    {
+      "path": "results/generation/shared_experimentalist_native_50_outputs.json",
+      "bytes": 7493,
+      "sha256": "862493aba752a5109b98063dce007ee519d74867da96c580dfb40d117ea93cb5"
+    },
+    {
+      "path": "results/quip/quip_e8p_model_tile_T5.json",
+      "bytes": 7975,
+      "sha256": "ee2c737ed9f5b5c9109550aac563e636217aa85f4262fc18b8cefca25e746948"
+    },
+    {
+      "path": "results/qwen/qwen_27b_cached_native_probe.json",
+      "bytes": 111599,
+      "sha256": "a178e06a444e6c50b5639b2c4bec92d2e03fe782ba3914d641c59adbc7c2d097"
+    },
+    {
+      "path": "results/qwen/qwen_7b_cached_native_probe.json",
+      "bytes": 25163,
+      "sha256": "6cb206c70781fe221bbde26f887ffbc868f6d75fc964b952df59c3e6e33ab421"
+    },
+    {
+      "path": "results/runs/cached-scalar-20260925-quip-storage/quip_cached_scalar.json.gz",
+      "bytes": 4358072,
+      "sha256": "abb560db3d9ca50999a1c7a4cd53c0643ccc61adacb8ff2dddc4c0fa323ffd30"
+    },
+    {
+      "path": "results/runs/cached-scalar-20260925/1p3b_cached_scalar.json.gz",
+      "bytes": 3427543,
+      "sha256": "c335ed8f62801bccc748e4596f10e6313c56a1c423f3b35343bb7b33c7d880bf"
+    },
+    {
+      "path": "results/runs/cached-scalar-20260925/700m_cached_scalar.json.gz",
+      "bytes": 3365089,
+      "sha256": "431d0efcf5da20fd746ec4ee43eb2510a5b05aec31ef8851e980690b9d7ba7d2"
+    },
+    {
+      "path": "results/runs/cached-scalar-20260925/idle_gate_validation.json",
+      "bytes": 172,
+      "sha256": "b621b04d68db46cb382b5bdb53f7162e27a3ed01e31b5befdef697810037b176"
+    },
+    {
+      "path": "results/runs/cached-scalar-20260925/quantized_gate_validation.json",
+      "bytes": 276,
+      "sha256": "5577def5f419feb5b70fac0ddcd1de67192450bbc7606ee58e8611ae0f6109ce"
+    },
+    {
+      "path": "results/runs/cached-scalar-20260925/qwen_27b_experimentalist_cached_multistep.json",
+      "bytes": 30924038,
+      "sha256": "06b3809c76a58145bd6ed5848042483dbe9b9652ce891b1b28edf1f111e37afa"
+    },
+    {
+      "path": "results/runs/cached-scalar-20260925/qwen_7b_experimentalist_cached_multistep.json",
+      "bytes": 3572020,
+      "sha256": "975de1c4bb71041a9538751efee2f2ebc7ab89a9513e09f06ab9dae2f88d709d"
+    },
+    {
+      "path": "results/runs/cached-scalar-final-output-audit-20260925/quantized_gate_validation.json",
+      "bytes": 354,
+      "sha256": "f9e497a7aeb27ecddccc7affb506e076ed71b56f00cfb2326c28a190a36e904b"
+    },
+    {
+      "path": "results/runs/cached-scalar-storage-audit-20260925/quantized_gate_validation.json",
+      "bytes": 432,
+      "sha256": "a1f711591ddf3711727b0259bc855e90161ff617b6de3f3b05e3cde5581e94ef"
+    },
+    {
+      "path": "results/runs/ifairy-int8-1p3b-20260927-v1/1p3b_cached_scalar.json.gz",
+      "bytes": 3726123,
+      "sha256": "e37c94df7a233170793f2615779b4378c2072b8e527544035482cd5469843c54"
+    },
+    {
+      "path": "results/runs/ifairy-int8-1p3b-20260927-v1/comparison.json",
+      "bytes": 3466,
+      "sha256": "b6ed86e8cb0afdf9c29310c79c6100a5f9ab85fd07a39c742b893f16092321a6"
+    },
+    {
+      "path": "results/runs/ifairy-int8-1p3b-20260927-v1/source_sha256.json",
+      "bytes": 2435,
+      "sha256": "3ac2c2d2757e81a793dba98694ab01301c7f64dfa422723ec8dddbeaa225fdb0"
+    },
+    {
+      "path": "results/runs/ifairy-int8-20260927-v1/700m_cached_scalar.json.gz",
+      "bytes": 3640446,
+      "sha256": "cffbd4dd873104f52eec2016ed0c45460c4d81ae5226c8faded15286b50a0cfd"
+    },
+    {
+      "path": "results/runs/ifairy-int8-20260927-v1/comparison.json",
+      "bytes": 5033,
+      "sha256": "d74c6bf86f5cc7ed39f10679b15d8a7e5f2926b52a493b6af30df4b9c03bdb51"
+    },
+    {
+      "path": "results/runs/ifairy-int8-20260927-v1/ifairy_int8_gate_validation.json",
+      "bytes": 721,
+      "sha256": "e781c35d5dbd6c640dcd32ae198fd584d141e663f1ad79d42fbc9273846182ab"
+    },
+    {
+      "path": "results/runs/ifairy-int8-20260927-v1/int8_phase_core.qasm",
+      "bytes": 193488,
+      "sha256": "b8687a8ec6ff37a4117a02067a75d40d0cf328f0e00c290a92c0dfce1c150f61"
+    },
+    {
+      "path": "results/runs/ifairy-int8-20260927-v1/int8_phase_core_manifest.json",
+      "bytes": 540,
+      "sha256": "2fcea1e49d8d6b2fd0bbab1350c2dc0c658282c6f337b941e8e99220a6220b90"
+    },
+    {
+      "path": "results/runs/ifairy-int8-20260927-v1/quip_fixed_point_tile_probe_v2.json",
+      "bytes": 1282,
+      "sha256": "f05e5605145b9759e5477bc398421d20ad20c58abfd4e407e8650cf3ded5dbab"
+    },
+    {
+      "path": "results/runs/ifairy-int8-20260927-v1/source_sha256.json",
+      "bytes": 2417,
+      "sha256": "67e0e9d3a1ef083fd101fe26c2469ed423b2b4b615cbf39ce05a4bfa0d7113f6"
+    },
+    {
+      "path": "results/runs/ifairy-phase-20260926-v1/700m_cached_scalar.json.gz",
+      "bytes": 3332905,
+      "sha256": "75b433e690a9b9448bb5f19df54f0e77ab610e0ed43e542fba4a5047a1ea5e37"
+    },
+    {
+      "path": "results/runs/ifairy-phase-20260926-v1/comparison.json",
+      "bytes": 1011,
+      "sha256": "c52d99fd40792186a7473a664ef3461038504bd2c9d2dccfc855e36a044519f8"
+    },
+    {
+      "path": "results/runs/ifairy-phase-20260926-v1/ifairy_phase_gate_validation.json",
+      "bytes": 233,
+      "sha256": "f1075a38744416fcba72b49ba7c98ed3b52521da2f326793ebbfeecdcbf5d9c4"
+    },
+    {
+      "path": "results/runs/ifairy-phase-20260926-v1/source_sha256.json",
+      "bytes": 702,
+      "sha256": "cecd75ccaf235ef2c03f9c91df73c1fb05e1ce13820e3c402078bbacb3826908"
+    },
+    {
+      "path": "results/runs/quip-fixed-20260927-v1/comparison.json",
+      "bytes": 3271,
+      "sha256": "3e33062966fbc08781bdb29e0d85b68890ec83f57a2158749f659ca9673928d2"
+    },
+    {
+      "path": "results/runs/quip-fixed-20260927-v1/quip_cached_scalar.json.gz",
+      "bytes": 4276824,
+      "sha256": "1c2f753568202d2a2b18a916cdd6689b41e51004ab3c4bf6141fd50814f4a72b"
+    },
+    {
+      "path": "results/runs/quip-fixed-20260927-v1/quip_fixed_gpu_validation.json",
+      "bytes": 286,
+      "sha256": "497a3c30628036e41d38aac78d2e712910e39ef279deafab92b84f97812cb89a"
+    },
+    {
+      "path": "results/runs/quip-fixed-20260927-v1/source_sha256.json",
+      "bytes": 2791,
+      "sha256": "181a96ec392dcf0c4306ea6a3aa511675ef9792f5494fed74a97b4734c7c0733"
+    },
+    {
+      "path": "results/runs/qwen7b-score-precision-20261026/prefill_debug_run1.json",
+      "bytes": 435025,
+      "sha256": "963e34600dff7eb035eab7357659d5fc3cc1f4f10a58bd37f6ec9ec6f16c68ad"
+    },
+    {
+      "path": "results/runs/qwen7b-score-precision-20261026/score_precision_run1.json",
+      "bytes": 20479,
+      "sha256": "869697c5ecfe0ae0628783210f5c71acd51c24f23963ba1098f328705caff06a"
+    },
+    {
+      "path": "results/runs/qwen7b-score-precision-20261026/source_sha256.json",
+      "bytes": 620,
+      "sha256": "443b89d927aa3bcd1a63ab7d1fc1b69e6f25d317c9ca6831f88e1d94942de7b2"
+    }
+  ]
+}

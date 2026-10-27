@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "retained_bits": 832,
+  "differing_bits": 129,
+  "gate_count": 1103696,
+  "dense_retained_bits": 928,
+  "dense_differing_bits": 132,
+  "bitwise_dense_equivalence": true,
+  "signed_zero_and_bias_checked": true
+}

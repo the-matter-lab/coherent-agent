@@ -1,0 +1,87 @@
+{
+  "model": "relaxml/Llama-2-7b-E8P-2Bit",
+  "tokens_per_branch": 50,
+  "dense": {
+    "retained_bits": 33404858395904,
+    "differing_bits": 8772832741378,
+    "by_kind": {
+      "scalar_result_macro": {
+        "calls": 400450,
+        "retained_bits": 77176958208,
+        "differing_bits": 23772516743
+      },
+      "scalar_dot": {
+        "calls": 16050,
+        "retained_bits": 33327681437696,
+        "differing_bits": 8749060224635
+      }
+    },
+    "generated_text": [
+      "\nI think that the spin-up readout is a good way to check the quality of the measurement. It is a good way to check the quality of the measurement.\nI think that the spin-up readout is a good way to",
+      "\nI think that the spin down readout is a very good way to measure the spin of a particle. It is very precise and it is very easy to use.\nI think that the spin down readout is a very good way to measure"
+    ],
+    "max_native_logit_relative_l2": 0.015142605639994144,
+    "native_next_token_matches": 100,
+    "native_next_token_comparisons": 100,
+    "max_precision_error_to_bound": 0.4036276548069836
+  },
+  "fixed_inplace": {
+    "retained_bits": 1501672688896,
+    "differing_bits": 527344282522,
+    "by_kind": {
+      "scalar_result_macro": {
+        "calls": 400450,
+        "retained_bits": 77176958208,
+        "differing_bits": 23772384827
+      },
+      "fixed_inplace_dot": {
+        "calls": 6400,
+        "retained_bits": 10730266624,
+        "differing_bits": 2864750347
+      },
+      "scalar_dot": {
+        "calls": 9650,
+        "retained_bits": 1413765464064,
+        "differing_bits": 500707147348
+      }
+    },
+    "generated_text": [
+      "\nI think that the spin-up readout is a good way to check the quality of the measurement. It is a good way to check the quality of the measurement.\nI think that the spin-up readout is a good way to",
+      "\nI think that the spin down readout is a very good way to measure the spin of a particle. It is very precise and it is very easy to use.\nI think that the spin down readout is a very good way to measure"
+    ],
+    "max_native_logit_relative_l2": 0.005826135165989399,
+    "native_next_token_matches": 100,
+    "native_next_token_comparisons": 100,
+    "max_precision_error_to_bound": 0.9995119570522206
+  },
+  "aligned_projection_calls": 6400,
+  "exact_integer_outputs_checked": 209420288,
+  "max_legacy_projection_relative_l2": 5.238209996605292e-05,
+  "legacy_projection_differing_bits": 223504,
+  "token_comparison_to_dense": [
+    {
+      "matching_positions": 50,
+      "total_positions": 50,
+      "first_different_position": null
+    },
+    {
+      "matching_positions": 50,
+      "total_positions": 50,
+      "first_different_position": null
+    }
+  ],
+  "reductions": {
+    "retained_bits": {
+      "factor": 22.2450995099755,
+      "percent": 95.50462788646298
+    },
+    "differing_bits": {
+      "factor": 16.63587343627265,
+      "percent": 93.98889391752877
+    }
+  },
+  "input_sha256": {
+    "results/runs/cached-scalar-20260925-quip-storage/quip_cached_scalar.json.gz": "abb560db3d9ca50999a1c7a4cd53c0643ccc61adacb8ff2dddc4c0fa323ffd30",
+    "results/runs/quip-fixed-20260927-v1/quip_cached_scalar.json.gz": "1c2f753568202d2a2b18a916cdd6689b41e51004ab3c4bf6141fd50814f4a72b"
+  }
+}

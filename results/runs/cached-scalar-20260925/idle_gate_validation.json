@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "linear_gate_ancillas": 192,
+  "linear_idle_differing_bits": 21,
+  "dynamic_idle_differing_bits": 24,
+  "conv_products_sums_and_output_match": true
+}

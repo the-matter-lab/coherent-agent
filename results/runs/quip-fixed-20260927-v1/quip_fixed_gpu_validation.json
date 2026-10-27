@@ -1,0 +1,12 @@
+{
+  "finite_fp16_encodings_checked": 63488,
+  "rounding_boundary_values_checked": 190469,
+  "integer_popcount_widths": [
+    41,
+    64
+  ],
+  "full_width_extreme_dots_checked": 4,
+  "retained_bits": 8832,
+  "differing_bits": 3285,
+  "independent_python_dot_and_popcount_match": true
+}

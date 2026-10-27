@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "integer_core": {
+    "input_qubits": 32,
+    "retained_ancilla_qubits": 128,
+    "differing_ancilla_bits": 87,
+    "scratch_peak": 196,
+    "gate_count": 9504,
+    "integer_updates": 8,
+    "outputs": [
+      [
+        -383,
+        256,
+        127,
+        0
+      ],
+      [
+        382,
+        -255,
+        -127,
+        0
+      ]
+    ],
+    "clean_scratch": true,
+    "inverse_restores_inputs": true
+  },
+  "int8_popcount_checked": true,
+  "all_int8_codes_checked": true,
+  "complex_forward_checked": true,
+  "complex_retained_bits": 3008,
+  "complex_differing_bits": 1117,
+  "precision": {
+    "all_finite": true,
+    "sampled_values": 32,
+    "max_error_to_bound": 0.931761259873409
+  }
+}
