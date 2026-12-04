@@ -1,7 +1,12 @@
 # Coherent agent
 
-Code and run records for the paper on Wigner's friend with a reasoning
-language model. The paper represents language-model inference as a reversible
+Code and run records for the paper:
+
+> **Thinking Needs Forgetting: A Quantum Language Model Cannot Afford To**
+> Zijian Zhang, Varinia Bernales, and Alán Aspuru-Guzik
+> [arXiv:2612.03170](https://arxiv.org/abs/2612.03170) [quant-ph] (2026)
+
+The paper represents language-model inference as a reversible
 quantum computation and counts the arithmetic ancilla qubits whose records
 differ between the two measurement branches.
 
@@ -25,7 +30,7 @@ laptop). It does not launch any remote jobs.
 
 | Paper item | Source |
 | --- | --- |
-| Table I counts, Fig. 2, storage estimate | `results/paper_inputs.json` selects the runs; `scripts/paper/build_cached_result_table.py`, `scripts/paper/plot_qwen_step_bits.py` |
+| Table I counts, Fig. 2, storage estimate | `results/paper_inputs.json` selects the runs; `scripts/paper/build_cached_result_table.py`, `scripts/paper/plot_qwen_step_bits_v2.py` |
 | Table II numerical deviations | the selected reports and comparisons, via `scripts/paper/build_cached_result_table.py` |
 | Fig. 1 | `scripts/paper/export_wigner_figure.py` |
 | Integer-implementation comparisons, Table III | `results/runs/*/comparison.json`, `scripts/validation/compare_ifairy_int8_run.py`, `scripts/validation/compare_quip_fixed_run.py` |
